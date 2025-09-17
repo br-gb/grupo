@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultado do Formulário</title>
+</head>
+<body>
+    <h1>Parabéns, você acaba de concluir seu primeiro formulário!</h1>
+
+    <h2>Dados do formulário:</h2>
+    <p id="dados"></p>
+
+    <script>
+        // Função para pegar os dados da URL e exibir na página
+        function getFormData() {
+            const urlParams = new URLSearchParams(window.location.search);
+
+            // Pegando os dados enviados via query string
+            const nome = urlParams.get('nome');
+            const quantidade = urlParams.get('quantidade');
+            const email = urlParams.get('email');
+            const mensagem = urlParams.get('mensagem');
+            const disciplina = urlParams.get('disciplina_preferida');
+
+            // Exibe os dados na tela
+            const dados = `
+                Nome: ${nome}<br>
+                Quantidade de irmãos: ${quantidade}<br>
+                E-mail: ${email}<br>
+                Mensagem: ${mensagem}<br>
+                Disciplina preferida: ${disciplina}
+            `;
+            
+            document.getElementById('dados').innerHTML = dados;
+        }
+
+        // Chama a função para mostrar os dados quando a página carregar
+        window.onload = getFormData;
+    </script>
+</body>
+</html>

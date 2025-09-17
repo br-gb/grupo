@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <h1>Formulário de Contato</h1>
+
+    <form action="resposta.html" method="GET">
+        <!-- Informações Pessoais -->
+        <fieldset>
+            <legend>Informações Pessoais:</legend>
+            <label for="nome">Nome:</label><br />
+            <input type="text" id="nome" name="nome" required /><br /><br />
+
+            <label for="quantidade">Quantidade de irmãos:</label><br />
+            <input type="number" id="quantidade" name="quantidade" min="1" max="10"><br /><br />
+
+            <label for="email">E-mail:</label><br />
+            <input type="email" id="email" name="email" required /><br /><br />
+        </fieldset>
+
+        <!-- Sugestões -->
+        <fieldset>
+            <legend>Sugestões:</legend>
+            <label for="mensagem">Mensagem:</label><br />
+            <textarea id="mensagem" name="mensagem" rows="4" cols="50"></textarea><br /><br />
+
+            <p>Insira sua senha:</p>
+            <input type="password" name="senha" required /><br /><br />
+
+            <p>Insira sua data de nascimento:</p>
+            <input type="date" name="data_nascimento" value="2025-09-17" required /><br /><br />
+        </fieldset>
+
+        <!-- Perguntas de múltipla escolha -->
+        <fieldset>
+            <legend>Perguntas de múltipla escolha:</legend>
+            
+            <p>Qual é a sua disciplina preferida?</p>
+
+            <input type="radio" id="disciplinas_matematica" name="disciplina_preferida" value="Matematica" />
+            <label for="disciplinas_matematica">Matemática</label><br />
+
+            <input type="radio" id="disciplinas_portugues" name="disciplina_preferida" value="Portugues" />
+            <label for="disciplinas_portugues">Português</label><br />
+
+            <input type="radio" id="disciplinas_historia" name="disciplina_preferida" value="Historia" />
+            <label for="disciplinas_historia">História</label><br /><br />
+        </fieldset>
+
+        <!-- Botão para enviar o formulário -->
+        <input type="submit" value="Enviar" />
+    </form>
+</body>
+</html>
+
